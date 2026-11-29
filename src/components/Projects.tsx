@@ -16,6 +16,7 @@ import shaDom1 from '../Media/sd1.png';
 import shaDom2 from '../Media/sd2.png';
 import shaDom from '../Media/shaDom.pdf';
 
+import placeholder from '../Media/placeholder.svg';
 import ps1 from '../Media/ps1.png';
 import ps2 from '../Media/ps2.png';
 import gp1 from '../Media/gp1.png';
@@ -27,6 +28,12 @@ interface MediaItem {
   alt?: string;
 }
 
+const placeholderMedia = (name: string): MediaItem[] => [1, 2, 3].map(n => ({
+  type: 'image' as const,
+  src: placeholder,
+  alt: `${name} placeholder ${n}`
+}));
+
 const Projects: React.FC = () => {
   const [activeImageIndex, setActiveImageIndex] = useState<{[key: number]: number}>({});
   const [expandedSections, setExpandedSections] = useState<{[key: string]: boolean}>({});
@@ -35,12 +42,47 @@ const Projects: React.FC = () => {
     {
       id: 4,
       title: 'CoinCubs - Financial Literacy & School Administration Ecosystem',
-      media: [] as MediaItem[],
+      media: placeholderMedia('CoinCubs'),
       overview: 'A full financial-literacy and classroom-management platform designed for UK primary schools. It tackles teacher administrative overload and the lack of practical financial education for pupils aged 7 to 12 together, replacing fragmented school systems with a single workflow-friendly tool that combines daily registers, behaviour management, payments and communication with a zero-prep financial education framework. Teachers run daily class operations through a streamlined interface, pupils learn budgeting, saving, community contribution and collective decision-making through a collaborative "70/30 economy", and parents use a secure portal for payments, digital form signing and school communication. Real-time updates keep teacher devices, class displays and parent accounts in sync, and individual balances stay confidential while encouraging shared responsibility.',
       tools: 'TypeScript, React, Vite, Supabase (PostgreSQL), Row-Level Security (RLS), Google OAuth, TanStack Query, Tailwind CSS, Netlify with CI/CD',
       learned: 'Designing an end-to-end school ecosystem with separate Teacher, Parent and Class Display interfaces, implementing GDPR-aware row-level security to protect pupil data at database level, designing a sub-5-second mobile workflow for teachers in live classroom environments, building a collaborative financial model that teaches real decision-making rather than token competition, and delivering real-time synchronisation across devices so the class runs smoothly.',
       github: 'https://github.com/KatieM00/CoinCubsWeb',
       demo: 'https://coincubs.netlify.app/'
+    },
+    {
+      id: 5,
+      title: 'TAG Engine - Hackathon AI assistant',
+      media: placeholderMedia('TAG Engine'),
+      overview: 'An AI assistant built for a company hackathon that takes a workflow problem described in plain English and matches it to the right product. It helps people who are not sure which tool solves their problem get to the right answer quickly, without needing to know the product range first.',
+      tools: 'To be added.',
+      learned: 'To be added.'
+    },
+    {
+      id: 6,
+      title: 'AI Office Hours and AI Enablement Hub',
+      noSocial: true,
+      media: placeholderMedia('AI Office Hours'),
+      overview: 'I co-lead the company\'s AI Office Hours, guiding the programme\'s direction and bringing the right people together to build shared resources. These include an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. I ran an anonymous survey with over 100 responses to find the barriers to AI adoption, and opened the sessions as a platform for colleagues to showcase their own AI projects, building a safe environment to experiment with AI and build new skills.',
+      tools: 'To be added.',
+      learned: 'To be added.'
+    },
+    {
+      id: 7,
+      title: 'Weekly AI automations for customer success',
+      noSocial: true,
+      media: placeholderMedia('AI automations'),
+      overview: 'A set of weekly AI automations that publish changelogs and newsletters, answer repeated questions and flag out-of-date documentation, freeing up time for work with customers.',
+      tools: 'To be added.',
+      learned: 'To be added.'
+    },
+    {
+      id: 8,
+      title: 'Technical documentation and customer training',
+      noSocial: true,
+      media: placeholderMedia('Technical documentation and training'),
+      overview: 'Over 160 pages of technical documentation, with the team knowledge base restructured into a single source of truth. I also built technical product training and onboarding documentation, including hands-on ScriptRunner courses for Jira and Confluence, a Jira fundamentals course and a 90-day onboarding programme, and built and led a Psychological Safety at work workshop.',
+      tools: 'To be added.',
+      learned: 'To be added.'
     },
     {
       id: 1,
@@ -143,7 +185,7 @@ const Projects: React.FC = () => {
         { label: "Shadow DOM PDF", link: shaDom }]
       },
     {
-      id: 3,
+      id: 9,
       title: 'Internal Training Documents',
       noSocial: true,
       media: [

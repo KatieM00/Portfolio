@@ -3,6 +3,9 @@ import {Code, Database, File, Calendar, Shield, Users, MessageCircle, Notebook, 
 
 const Skills: React.FC = () => {
   const technicalSkills = [
+    { name: 'Jira', icon: Notebook, level: 'H' },
+    { name: 'Confluence', icon: File, level: 'H' },
+    { name: 'ScriptRunner', icon: Code, level: 'H' },
     { name: 'Okta', icon: Shield, level: 'M' },
     { name: 'Dayforce', icon: Users, level: 'H' },
     { name: 'Kinetic', icon: Database, level: 'H' },
@@ -34,6 +37,7 @@ const Skills: React.FC = () => {
     'Problem Solving', 'Team Leadership', 'Customer Support', 'Empathy',
     'Adaptability', 'Collaboration', 'Documentation',
     'Learning Agility', 'Organisation', 'Conflict Resolution',
+    'Customer Success', 'Technical Advisory', 'Workshop Facilitation', 'AI Enablement',
   ];
 
   const getIconColor = (level: string) => {
