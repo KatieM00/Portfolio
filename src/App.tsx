@@ -11,6 +11,7 @@ import Volunteering from './components/Volunteering';
 import Contact from './components/Contact';
 import { useScrollSpy } from './hooks/useScrollSpy';
 import { smoothScrollTo } from './utils/smoothScroll';
+import EditorChrome from './edit/EditorChrome';
 
 const sectionIds = ['overview', 'skills', 'work', 'education', 'projects', 'courses', 'volunteering', 'contact'];
 
@@ -29,6 +30,7 @@ function App() {
 
   return (
     <div className="flex min-h-screen bg-white">
+      <EditorChrome />
       {/* Mobile Menu Button */}
       <button
         onClick={toggleSidebar}

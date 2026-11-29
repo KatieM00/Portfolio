@@ -1,0 +1,832 @@
+{
+  "_readme": "All portfolio content. Edited on the live site in edit mode (pencil button, top right). Saving commits this file.",
+  "version": 1,
+  "profile": {
+    "name": "Katie Roberts",
+    "location": "Europe",
+    "photo": "/media/profile_picture.jpg",
+    "cv": "/media/Katie_Roberts.pdf",
+    "paragraphs": [
+      "I’m a versatile and people-focused professional with over six years experience across customer support, internal documentation, and team leadership. Currently working at The Adaptavist Group as a Technical Customer Success Manager for ScriptRunner, I act as a trusted technical advisor to key customers, guiding product adoption, complex scripting needs and cloud migrations, and I create training and documentation that helps teams and customers get more from their tools.",
+      "My background spans the education, SaaS, and service sectors, giving me a well-rounded approach to problem-solving, communication, and collaboration. I have a particular strength in breaking down complex information into clear, accessible resources, whether for customers, colleagues, or wider teams. This is supported by my academic grounding in educational research, as well as practical experience in instructional design and content creation.",
+      "Whether I’m supporting customers, coordinating a team, or writing documentation, I bring an analytical mindset, strong communication skills, and a genuine commitment to improving experiences, for users and teams alike."
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/katieroberts00/",
+      "github": "https://github.com/KatieM00",
+      "devpost": "https://devpost.com/katiemroberts00"
+    }
+  },
+  "nav": {
+    "overview": "Overview",
+    "skills": "Skills",
+    "work": "Work History",
+    "education": "Education",
+    "projects": "Projects",
+    "courses": "Courses",
+    "volunteering": "Volunteering",
+    "contact": "Contact"
+  },
+  "headings": {
+    "skills": "Skills & Tools",
+    "tools": "Tools",
+    "learning": "Currently Learning",
+    "professional": "Professional Skills",
+    "work": "Work Experience",
+    "education": "Education & Certifications",
+    "projects": "Featured Projects",
+    "courses": "Additional Courses",
+    "volunteering": "Volunteer Experience",
+    "contact": "Get In Touch"
+  },
+  "tools": [
+    {
+      "name": "Jira",
+      "icon": "Notebook",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Confluence",
+      "icon": "File",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "ScriptRunner",
+      "icon": "Code",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Okta",
+      "icon": "Shield",
+      "level": "M",
+      "isLearning": false
+    },
+    {
+      "name": "Dayforce",
+      "icon": "Users",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Kinetic",
+      "icon": "Database",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Cerb",
+      "icon": "Headset",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Trello",
+      "icon": "Notebook",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Zoom",
+      "icon": "Headset",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Calendly",
+      "icon": "Calendar",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Microsoft Office",
+      "icon": "File",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Productboard",
+      "icon": "File",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "CleanShot X",
+      "icon": "Laptop",
+      "level": "M",
+      "isLearning": false
+    },
+    {
+      "name": "Parallels",
+      "icon": "Laptop",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Notion",
+      "icon": "File",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "Canva",
+      "icon": "Database",
+      "level": "H",
+      "isLearning": false
+    },
+    {
+      "name": "GitHub",
+      "icon": "Github",
+      "level": "M",
+      "isLearning": false
+    },
+    {
+      "name": "GitLab",
+      "icon": "Gitlab",
+      "level": "M",
+      "isLearning": false
+    },
+    {
+      "name": "SPSS",
+      "icon": "Database",
+      "level": "L",
+      "isLearning": false
+    },
+    {
+      "name": "My SQL",
+      "icon": "Database",
+      "level": "L",
+      "isLearning": false
+    },
+    {
+      "name": "Supabase",
+      "icon": "Database",
+      "level": "L",
+      "isLearning": true
+    },
+    {
+      "name": "Netlify",
+      "icon": "Code",
+      "isLearning": true,
+      "level": "M"
+    },
+    {
+      "name": "HTML",
+      "icon": "Code",
+      "level": "M",
+      "isLearning": true
+    },
+    {
+      "name": "Javascript",
+      "icon": "Code",
+      "level": "L",
+      "isLearning": true
+    },
+    {
+      "name": "CSS",
+      "icon": "Code",
+      "level": "L",
+      "isLearning": true
+    },
+    {
+      "name": "Typescript",
+      "icon": "Code",
+      "level": "L",
+      "isLearning": true
+    },
+    {
+      "name": "React",
+      "icon": "Code",
+      "level": "L",
+      "isLearning": true
+    }
+  ],
+  "professionalSkills": [
+    "Communication",
+    "Critical Thinking",
+    "Team Training",
+    "Strategic Thinking",
+    "Problem Solving",
+    "Team Leadership",
+    "Customer Support",
+    "Empathy",
+    "Adaptability",
+    "Collaboration",
+    "Documentation",
+    "Learning Agility",
+    "Organisation",
+    "Conflict Resolution",
+    "Customer Success",
+    "Technical Advisory",
+    "Workshop Facilitation",
+    "AI Enablement"
+  ],
+  "work": [
+    {
+      "company": "The Adaptavist Group",
+      "position": "Technical Customer Success Manager, ScriptRunner",
+      "duration": "Sep 2026 - Present",
+      "location": "Remote",
+      "description": "I'm a trusted technical advisor to a portfolio of key customers worth around $4m, guiding product adoption and complex scripting needs as well as Data Center to Cloud migrations. I run customer discovery sessions and demos as well as migration workshops, including 20+ independent sessions in my first month of leading customer engagements. In one quarter I closed 235 tickets and held 35 customer meetings, while monitoring account health to reduce churn and spot growth opportunities.\n\nDocumentation is a big part of the role. I've written over 160 pages of technical documentation and restructured the team's knowledge base into a single source of truth. I use AI to keep that content current, with weekly automations that publish product changelogs and newsletters, answer repeated product questions and flag out-of-date documentation. For the company hackathon I created TAG Engine, an AI assistant that matches a plain-English workflow problem to the right product.\n\nI co-lead the company's AI Office Hours, which has evolved from a monthly session into a broader AI enablement programme. Attendance was concentrated among colleagues who were already confident with AI, so we ran an anonymous survey, with over 100 responses, to identify the barriers for everyone else. Working with colleagues who contribute their time, I guide the direction of the programme and bring the right people together, which has produced an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. The sessions are also a platform for colleagues to showcase their own AI projects to the wider company, encouraging others to get involved. The aim is a safe environment where colleagues across every role can experiment with AI and build new skills, shaped by colleague feedback and the needs of the company.",
+      "skills": [
+        "Customer Success",
+        "Technical Documentation",
+        "AI Enablement",
+        "Jira",
+        "Confluence",
+        "Data Center to Cloud Migration"
+      ]
+    },
+    {
+      "company": "The Adaptavist Group",
+      "position": "Technical Customer Success Associate, ScriptRunner",
+      "duration": "Dec 2025 - Sep 2026",
+      "location": "EMEA",
+      "description": "I supported small to medium and large customer accounts through onboarding and adoption, building long-term relationships and helping customers see real return from ScriptRunner. I advised customers on best practices and compliance queries, and spotted opportunities for them to expand their use of the product. I also gave demos and training, and worked through scripts and code with customers so they could get the most out of ScriptRunner.\n\nI built technical product training and onboarding documentation for my team, including hands-on ScriptRunner courses for Jira and Confluence and a Jira fundamentals course. I also created a 90-day onboarding programme for new starters and built and led a Psychological Safety at work workshop. Beyond my own accounts I moderated discussions in the ScriptRunner Loop community and connected users with experts, and I fed customer insights back to the product teams to help shape future improvements.",
+      "skills": [
+        "Customer Success",
+        "Customer Onboarding",
+        "Training",
+        "Community Management",
+        "Documentation"
+      ]
+    },
+    {
+      "company": "1Password",
+      "position": "CX Technical Representative",
+      "duration": "Sep 2023 - Nov 2025",
+      "location": "Remote",
+      "description": "Provided Level 2 technical support across multiple platforms (browsers, Windows, macOS, Linux) while maintaining exceptional SLA performance and high daily ticket resolution rates. Collaborated with cross-functional teams to bridge communication between customers and developers, identifying feature requests and bugs through Productboard and GitLab. Created comprehensive internal documentation to address knowledge gaps and mentored team members. Built strong B2B and B2C customer relationships through empathetic, solution-focused support, translating complex technical concepts into accessible guidance. Demonstrated proactive learning and exceptional time management while contributing to broader company KPIs.",
+      "skills": [
+        "Technical Troubleshooting",
+        "Customer Support",
+        "GitLab",
+        "Productboard",
+        "Documentation",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "company": "The University of the West of England (UWE)",
+      "position": "Customer Relations Assistant",
+      "duration": "May 2023 - Sep 2023",
+      "location": "Bristol, UK",
+      "description": "Provided comprehensive multi-channel support (phone and email) to over 6,000 students, addressing academic, housing, emotional, and financial challenges while maintaining strong relationships with external building management and internal cross-functional teams. Managed complex student accommodation allocation processes using SQL databases (Kintetix) and Archibus to ensure optimal occupancy and student satisfaction. Developed strong interpersonal skills through effective communication with diverse stakeholders, building rapport and resolving conflicts. Demonstrated exceptional organizational capabilities by managing complex databases, coordinating calendars, and consistently meeting deadlines in a fast-paced environment.",
+      "skills": [
+        "Customer Support",
+        "SQL",
+        "Kintetix",
+        "Archibus",
+        "Database Management"
+      ]
+    },
+    {
+      "company": "Coffee #1",
+      "position": "Assistant Manager",
+      "duration": "Jan 2023 - Apr 2023",
+      "location": "Bristol, UK",
+      "description": "Led and motivated team members to achieve sales targets while managing day-to-day operations of a fast-paced coffee shop. Recruited, hired, and trained new staff members, fostering a positive work environment that enhanced team performance and customer service quality. Analyzed financial performance and stock trends to identify improvement opportunities and implement strategies to enhance store performance. Ensured efficient staff scheduling and allocation while maintaining adequate service levels and high customer NPS. Delivered exceptional customer service while maintaining optimal inventory levels and implementing effective promotional strategies to increase sales and customer loyalty.",
+      "skills": [
+        "Team Leadership",
+        "Staff Management",
+        "Financial Analysis",
+        "Customer Service",
+        "Inventory Management"
+      ]
+    },
+    {
+      "company": "Costa Coffee",
+      "position": "Manager",
+      "duration": "Jan 2022 - Oct 2022",
+      "location": "Bristol, UK",
+      "description": "Successfully managed and developed a high-performing team through effective recruiting, training, and continuous support, creating a positive work environment that drove sales and profit. Analyzed financial performance to identify trends and implement strategic initiatives that increased sales and improved operational efficiency. Ensured smooth daily operations in a high-volume environment through effective scheduling, inventory management, and collaboration with train station staff. Encouraged team focus on high NPS while adhering to key health and safety regulations and service quality standards.",
+      "skills": [
+        "Team Management",
+        "Financial Analysis",
+        "Operations Management",
+        "Staff Development",
+        "Customer Experience"
+      ]
+    },
+    {
+      "company": "Education First (EF)",
+      "position": "Activity Manager and Seasonal Activity Leader",
+      "duration": "Jun 2017 - Aug 2021",
+      "location": "Bristol, UK",
+      "description": "Progressed from Activity Leader (2017-2020) to Activity Manager, successfully leading and training a diverse team of activity leaders while providing ongoing support and feedback to ensure high-quality, educational, and safe program delivery for international students. Adhered to strict government-enforced Covid-19 health and safety guidelines, ensuring safety of all staff and students. Developed and managed engaging activity programs that aligned with curriculum objectives to enhance overall student experience and cultural immersion. Built strong relationships with local businesses and organizations to create unique and enriching experiences for students, expanding the range of activities offered. Demonstrated strong organizational and planning skills by managing budgets, logistics, and resources to deliver high-quality activities within budgetary constraints.",
+      "skills": [
+        "Team Leadership",
+        "Program Development",
+        "Budget Management",
+        "Stakeholder Relations",
+        "Health & Safety Compliance"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Exeter ",
+      "degree": "MSc Educational Research",
+      "duration": "Oct 2022 - Feb 2024",
+      "location": "Distance Learning",
+      "description": "Conducted comprehensive research utilizing SPSS and Python for data analysis across core modules including The Nature of Educational Enquiry, Interpretive Methodologies, Scientific Methodologies, and Designing and Communicating Research. Completed final thesis exploring \"University students perception of the effectiveness of their financial education in preparing them for life out of education,\" demonstrating advanced research capabilities and critical analysis of educational outcomes and student preparedness.",
+      "coursework": [
+        "The Nature of Educational Enquiry",
+        "Scientific Methodologies",
+        "Interpretive Methodologies",
+        "Qualitative and Quantitative Methods",
+        "Designing and Communicating Research",
+        "Dissertation"
+      ],
+      "skills": [
+        "Qualitative Research Methods",
+        "Quantitative Research Methods",
+        "Data Analysis",
+        "SPSS",
+        "Python",
+        "Communication",
+        "Data visualisation",
+        "Educational research"
+      ],
+      "type": "degree"
+    },
+    {
+      "institution": "The University of the West of England - (UWE)",
+      "degree": "BA (hons) Studies in Education",
+      "duration": "Sep 2018 - Jun 2022",
+      "location": "Bristol, UK",
+      "description": "Developed a strong foundation in educational theory and practice with a focus on primary education (KS1 and KS2). Conducted independent research on the impact of statutory assessments on primary-aged children, demonstrating advanced research and analytical skills. Gained extensive practical experience through professional placements, emphasizing inclusive teaching and learning approaches. Completed additional trainee teacher role (Feb 2019 - Nov 2021), gaining hands-on teaching experience across KS1 and KS2 while developing strong classroom management and differentiation skills with a commitment to inclusive education.",
+      "coursework": [
+        "Inclusive Practice",
+        "Professional Practice",
+        "Pedagogy developement",
+        "Educational Theory",
+        "Dissertation"
+      ],
+      "skills": [
+        "Primary Education",
+        "Inclusive Teaching",
+        "Lesson Planning",
+        "Classroom Management",
+        "Digital Learning"
+      ],
+      "type": "degree"
+    },
+    {
+      "institution": "South Devon College ",
+      "degree": "Access to HE Social Sciences",
+      "duration": "2Sep 2016 - Jun 2017",
+      "location": "Paignton, UK",
+      "description": "Developed a strong foundation in social sciences, including sociology, psychology, and criminology. Demonstrated leadership and interpersonal skills as a peer-elected student representative. Explored key sociological concepts such as family, media, education, and crime and deviance, developing critical thinking and analytical skills through comprehensive study of social structures and human behavior.",
+      "coursework": [
+        "Sociology",
+        "Psychology",
+        "Criminology"
+      ],
+      "skills": [
+        "Social Research",
+        "Critical Analysis",
+        "Leadership",
+        "Interpersonal Skills",
+        "Student Representation"
+      ],
+      "type": "College degree"
+    }
+  ],
+  "projects": [
+    {
+      "id": "4",
+      "title": "CoinCubs - Financial Literacy & School Administration Ecosystem",
+      "media": [
+        {
+          "type": "video",
+          "src": "/media/CoinCubs_promo.mp4",
+          "alt": "CoinCubs promo video"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "CoinCubs placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "CoinCubs placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "CoinCubs placeholder 3"
+        }
+      ],
+      "overview": "A full financial-literacy and classroom-management platform designed for UK primary schools. It tackles teacher administrative overload and the lack of practical financial education for pupils aged 7 to 12 together, replacing fragmented school systems with a single workflow-friendly tool that combines daily registers, behaviour management, payments and communication with a zero-prep financial education framework. Teachers run daily class operations through a streamlined interface, pupils learn budgeting, saving, community contribution and collective decision-making through a collaborative \"70/30 economy\", and parents use a secure portal for payments, digital form signing and school communication. Real-time updates keep teacher devices, class displays and parent accounts in sync, and individual balances stay confidential while encouraging shared responsibility.",
+      "tools": "TypeScript, React, Vite, Supabase (PostgreSQL), Row-Level Security (RLS), Google OAuth, TanStack Query, Tailwind CSS, Netlify with CI/CD",
+      "learned": "Designing an end-to-end school ecosystem with separate Teacher, Parent and Class Display interfaces, implementing GDPR-aware row-level security to protect pupil data at database level, designing a sub-5-second mobile workflow for teachers in live classroom environments, building a collaborative financial model that teaches real decision-making rather than token competition, and delivering real-time synchronisation across devices so the class runs smoothly.",
+      "github": "https://github.com/KatieM00/CoinCubsWeb",
+      "demo": "https://coincubs.netlify.app/"
+    },
+    {
+      "id": "5",
+      "title": "TAG Engine - Hackathon AI assistant",
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "TAG Engine placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "TAG Engine placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "TAG Engine placeholder 3"
+        }
+      ],
+      "overview": "An AI assistant built for a company hackathon that takes a workflow problem described in plain English and matches it to the right product. It helps people who are not sure which tool solves their problem get to the right answer quickly, without needing to know the product range first.",
+      "tools": "To be added.",
+      "learned": "To be added."
+    },
+    {
+      "id": "6",
+      "title": "AI Office Hours and AI Enablement Hub",
+      "noSocial": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI Office Hours placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI Office Hours placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI Office Hours placeholder 3"
+        }
+      ],
+      "overview": "I co-lead the company's AI Office Hours, guiding the programme's direction and bringing the right people together to build shared resources. These include an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. I ran an anonymous survey with over 100 responses to find the barriers to AI adoption, and opened the sessions as a platform for colleagues to showcase their own AI projects, building a safe environment to experiment with AI and build new skills.",
+      "tools": "To be added.",
+      "learned": "To be added."
+    },
+    {
+      "id": "7",
+      "title": "Weekly AI automations for customer success",
+      "noSocial": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI automations placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI automations placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI automations placeholder 3"
+        }
+      ],
+      "overview": "A set of weekly AI automations that publish changelogs and newsletters, answer repeated questions and flag out-of-date documentation, freeing up time for work with customers.",
+      "tools": "To be added.",
+      "learned": "To be added."
+    },
+    {
+      "id": "8",
+      "title": "Technical documentation and customer training",
+      "noSocial": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "Technical documentation and training placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "Technical documentation and training placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "Technical documentation and training placeholder 3"
+        }
+      ],
+      "overview": "Over 160 pages of technical documentation, with the team knowledge base restructured into a single source of truth. I also built technical product training and onboarding documentation, including hands-on ScriptRunner courses for Jira and Confluence, a Jira fundamentals course and a 90-day onboarding programme, and built and led a Psychological Safety at work workshop.",
+      "tools": "To be added.",
+      "learned": "To be added."
+    },
+    {
+      "id": "1",
+      "title": "Day Weave - AI planning tool",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://vimeo.com/1094460411",
+          "alt": "Day Weave demo video"
+        },
+        {
+          "type": "video",
+          "src": "/media/DayWeave_ad.mp4",
+          "alt": "Day Weave promo video"
+        },
+        {
+          "type": "image",
+          "src": "/media/Beta_testing_survey_Overview.png",
+          "alt": "Beta testing survey overview"
+        },
+        {
+          "type": "image",
+          "src": "/media/First_successful_plan_generation.png",
+          "alt": "First time success with plan generation"
+        },
+        {
+          "type": "image",
+          "src": "/media/Surprise_me_1.png",
+          "alt": "Day Weave UI"
+        },
+        {
+          "type": "image",
+          "src": "/media/Help_me_plan page.png",
+          "alt": "Day Weave UI"
+        },
+        {
+          "type": "image",
+          "src": "/media/Landing page.png",
+          "alt": "Day Weave UI"
+        }
+      ],
+      "overview": "Developed full-stack AI-powered day planning application that transforms 3+ hours of planning into 30 seconds of serendipitous discovery. Built for Worlds Largest Hackathon, featuring innovative \"Surprise Me!\" mystery mode that creates progressive reveals of curated activities. Integrates multiple APIs with intelligent prompt engineering to generate personalised itineraries under 2 minutes, achieving 100% user satisfaction in beta testing.",
+      "tools": "React, TypeScript, Supabase, Google Maps API, Google Gemini AI, OpenWeather API, Google Places API, Netlify, PostgreSQL, Edge Functions, Row-Level Security, IONOS Domain, Bolt.new",
+      "learned": "Multi-API orchestration and server-side security implementation, AI prompt engineering for location-based recommendations, real-time data fusion combining weather and places APIs, progressive web app development with mobile-first responsive design, user experience design for reducing decision fatigue, secure authentication systems, and hackathon development under tight deadlines",
+      "github": "https://github.com/KatieM00/DayWeave",
+      "devpost": "https://devpost.com/katiemroberts00",
+      "demo": "https://dayweave.com/"
+    },
+    {
+      "id": "2",
+      "title": "Yuh Hear Dem - Parliamentary Intelligence System",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://www.youtube.com/watch?v=kLPxpGwY6HQ",
+          "alt": "Yuh Hear Dem demo video"
+        },
+        {
+          "type": "image",
+          "src": "/media/YHD_Landing_Page.png",
+          "alt": "Landing page for Yuh Hear Dem"
+        },
+        {
+          "type": "image",
+          "src": "/media/YHD_Chat.png",
+          "alt": "Example chat with Yuh Hear Dem"
+        },
+        {
+          "type": "image",
+          "src": "/media/YHD_Landing_Page.png",
+          "alt": "Landing page for Yuh Hear Dem"
+        }
+      ],
+      "overview": "Co-developed civic transparency tool using Googles Agent Development Kit (ADK) to make parliamentary proceedings searchable and accessible. Built to transform long, unstructured YouTube recordings from Barbados Parliament into conversational knowledge assistant. Implemented hybrid GraphRAG search combining knowledge graphs with vector embeddings to provide timestamped responses and follow-up questions. Applied educational design principles for user-friendly interface that makes civic engagement intuitive and natural.",
+      "tools": "Python, Google ADK, MongoDB Atlas, Gemini Flash, Knowledge Graphs, Vector Embeddings, HTML/CSS/JavaScript, YouTube API, GraphRAG, LLM Integration",
+      "learned": "Knowledge graph architecture design from messy real-world transcripts, hybrid search systems combining graph and vector databases, LLM prompt engineering for civic data processing, real-time AI chat interface development, transcript cleaning and entity extraction, collaborative remote development across time zones, and building production-grade AI tools grounded in structured data",
+      "github": "https://github.com/KatieM00/YuhHearDem",
+      "devpost": "https://devpost.com/katiemroberts00",
+      "demo": "https://yuhheardem.com/"
+    },
+    {
+      "id": "10",
+      "title": "HyperPixation - Pixelated image guessing game",
+      "media": [
+        {
+          "type": "video",
+          "src": "/media/HyperPixation_promo.mp4",
+          "alt": "HyperPixation promo video"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "HyperPixation placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "HyperPixation placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "HyperPixation placeholder 3"
+        }
+      ],
+      "overview": "A silly but surprisingly addictive browser game built for the Code with Kiro hackathon. The idea is a mix of hyperfixation and pixels. Players get 10 levels, each with a heavily pixelated image that becomes clearer with every wrong guess (50px, 35px, 20px, 10px, then 1px). Scoring starts at 5 points and drops by one for each failed attempt, with a 30-second timer on the final guess. Images are everyday objects and views, such as animals, food, nature and landmarks, so anyone can play without needing niche knowledge.",
+      "tools": "React, TypeScript, Vite, Tailwind CSS, HTML5 Canvas for the pixelation, Vitest and Testing Library, Netlify, and Kiro as an AI development partner, turning written specs for the game flow, levels and scoring into working React components.",
+      "learned": "Applying pixelation effects to web images with Canvas and scaling, designing scoring and timing mechanics that balance fairness with challenge, using spec-driven AI-assisted development to prototype quickly while staying creative, keeping the interface simple for a casual game, and finding a reliable source of free, correctly labelled images.",
+      "github": "https://github.com/KatieM00/HyperPixation",
+      "demo": "https://hyperpixation.netlify.app/",
+      "devpost": "https://devpost.com/software/cat-chronicals"
+    },
+    {
+      "id": "3",
+      "title": "Self-Directed Learning Documents",
+      "noSocial": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/compThinking.png",
+          "alt": "What is computational thinking?"
+        },
+        {
+          "type": "image",
+          "src": "/media/sd1.png",
+          "alt": "Shadow DOM explained Page 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/sd2.png",
+          "alt": "Shadow DOM explained Page 2"
+        }
+      ],
+      "overview": "To support my development in my role at 1Password, I created a series of visual learning guides. Drawing on my background in teacher training, I designed these resources to help structure and reinforce new technical knowledge in a way that was both accessible and engaging. These documents not only aided my own understanding, but also reflect my ability to break down complex topics visually—an approach that aligns well with both learning and instructional design best practices.",
+      "tools": "I only used Google Docs to create these. I have become a master at all the formatting tricks and shortcuts to make the most of this tool.",
+      "learned": "Through this process, I developed a stronger ability to structure and communicate technical information in a visually accessible way. It reinforced my understanding of new concepts, improved my documentation skills, and demonstrated how self-directed learning can feed into broader team knowledge and internal resources.",
+      "documents": [
+        {
+          "label": "Computational Thinking PNG",
+          "link": "/media/compThinking.png"
+        },
+        {
+          "label": "Shadow DOM PDF",
+          "link": "/media/shaDom.pdf"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Internal Training Documents",
+      "noSocial": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/gp1.png",
+          "alt": "Example 1 of Group policies document"
+        },
+        {
+          "type": "image",
+          "src": "/media/gp2.png",
+          "alt": "Example 2 of Group policies document"
+        },
+        {
+          "type": "image",
+          "src": "/media/ps1.png",
+          "alt": "Example 1 of Page structure document"
+        },
+        {
+          "type": "image",
+          "src": "/media/ps2.png",
+          "alt": "Example 2 of Page structure document"
+        }
+      ],
+      "overview": "To support my development in my role at 1Password, I created a series of visual learning guides. Drawing on my background in teacher training, I designed these resources to help structure and reinforce new technical knowledge in a way that was both accessible and engaging. These documents not only aided my own understanding, but also reflect my ability to break down complex topics visually—an approach that aligns well with both learning and instructional design best practices.",
+      "tools": "I only used Google Docs to create these. I have become a master at all the formatting tricks and shortcuts to make the most of this tool.",
+      "learned": "Through this process, I developed a stronger ability to structure and communicate technical information in a visually accessible way. It reinforced my understanding of new concepts, improved my documentation skills, and demonstrated how self-directed learning can feed into broader team knowledge and internal resources.",
+      "documents": [
+        {
+          "label": "How Group Policies and 1Password",
+          "link": "/media/gp1.png"
+        },
+        {
+          "label": "Understanding page structure for troubleshooting",
+          "link": "/media/ps1.png"
+        }
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "title": "Instructional Design Fundamentals",
+      "institution": "Cambridge Institute of Continuing Education",
+      "duration": "2024",
+      "location": "Online",
+      "description": "A comprehensive 6-week course covering the theory and practice of creating effective learning and training content. Explored the ADDIE model (Analysis, Design, Development, Implementation, and Evaluation), learning domains and Blooms Taxonomy, and hands-on experience designing instructional content using storyboard approaches. Gained practical skills in audience analysis, writing effective learning objectives, and evaluating training effectiveness - directly applicable to creating user-centered technical documentation and training materials.",
+      "skills": [
+        "Instructional Design",
+        "Audience Analysis",
+        "Learning Objectives",
+        "Content Storyboarding",
+        "Training Evaluation"
+      ]
+    },
+    {
+      "title": "Junior Data Science Degree",
+      "institution": "Code First Girls",
+      "duration": "2023",
+      "location": "Online",
+      "description": "Achieved a Distinction in a DSTL-sponsored Junior Data Scientist degree, building a strong foundation in data analysis and key programming languages including Python, SQL, and JavaScript. Gained hands-on experience in data manipulation, visualisation, machine learning, and software development through an intensive, industry-focused curriculum. Developed project management and presentation skills while working on a group project investigating the gender pay gap in the film industry.",
+      "skills": [
+        "Data Analysis",
+        "Python",
+        "SQL",
+        "JavaScript",
+        "Machine Learning",
+        "Data Visualisation",
+        "Project Management"
+      ]
+    },
+    {
+      "title": "Certificate Program in Learning and Development",
+      "institution": "Udemy",
+      "duration": "2024",
+      "location": "Online",
+      "description": "A short course covering the strategic role of Learning and Development in business operations and how to transform L&D from a cost center to a strategic business partner. Explored the complete end-to-end L&D process including strategy building, learner engagement, intervention design, and measuring return on learning investment. Gained understanding of how to align training goals with business objectives and sustaining continuous learning in workplace environments.",
+      "skills": [
+        "Learning & Development",
+        "Instructional Design",
+        "Stakeholder Management",
+        "Training Strategy",
+        "Measuring Learning ROI",
+        "L&D Competencies"
+      ]
+    },
+    {
+      "title": "Project Management Fundamentals",
+      "institution": "1Password",
+      "duration": "2024",
+      "location": "Online",
+      "description": "I built a foundational understanding of core Project Management principles, including essential skills for planning, organising, and controlling projects. This includes familiarity with key roles within project teams and the application of tools like the RACI matrix. I’ve explored practical best practices to ensure projects are delivered successfully, particularly within educational design contexts. These skills support the timely delivery of high-quality resources.",
+      "skills": [
+        "Project Management",
+        "Project Planning",
+        "Team Coordination",
+        "RACI Matrix",
+        "Educational Design",
+        "Resource Delivery"
+      ]
+    },
+    {
+      "title": "HTML, CSS, and JavaScript Fundamentals",
+      "institution": "The Odin Project",
+      "duration": "2024",
+      "location": "Online",
+      "description": "II developed foundational skills in HTML, CSS, and JavaScript, with a focus on how they apply across different contexts. Through my work with 1Password, I’ve gained a stronger understanding of page structure, user interaction, and the ability to inspect and interpret page behaviour. I’m also expanding into website design, with growing awareness of how UI/UX choices influence user perception. This learning has enhanced both my course design understanding and my ability to contribute effectively in my role at 1Password.",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "UI/UX Design",
+        "Web Development",
+        "Course Design"
+      ]
+    }
+  ],
+  "volunteering": [
+    {
+      "organization": "Museum of Oxford (MOX)",
+      "role": "General Volunteer",
+      "duration": "April, 2025 - Present",
+      "location": "Oxford, UK",
+      "description": "Provided comprehensive visitor services including welcoming guests and delivering informational support to enhance the overall visitor experience. Supported diverse event programming for families, schools, and senior visitors, ensuring inclusive and engaging experiences for all demographics. Assisted with front-of-house operations and community outreach initiatives to strengthen organizational presence and accessibility. Provided dedicated support for community-focused events, fostering positive relationships and encouraging ongoing engagement with the organisation.",
+      "impact": "Enhanced visitor satisfaction and accessibility by creating welcoming, informative experiences that encouraged repeat visits and positive word-of-mouth recommendations. Strengthened community connections through successful event programming and outreach initiatives, expanding the organisations reach and impact within the local community.",
+      "skills": [
+        "Customer Service",
+        "Event Support",
+        "Community Outreach",
+        "Front-of-House Operations",
+        "Stakeholder Engagement"
+      ]
+    },
+    {
+      "organization": "Team4Tech",
+      "role": "Cybersecurity consultant",
+      "duration": "October, 2024",
+      "location": "Remote",
+      "description": "Collaborated with Team4Tech to develop solutions for critical cybersecurity issues faced by their education-focused non-profit partner, Pró-Saber. Employed a human-centered design process to develop prototypes for improved cybersecurity practices within the organization. Contributed to a collaborative team environment, honing problem-solving skills while making a positive impact on a global educational non-profit through enhanced digital security measures.",
+      "impact": "Provided comprehensive security solutions and strategic next steps to strengthen Pró-Sabers cybersecurity posture, protecting them from future cyber threats and ensuring the safety and security of the children they serve through their educational programs.",
+      "skills": [
+        "Cybersecurity",
+        "Human-Centered Design",
+        "Problem Solving",
+        "Team Collaboration",
+        "Non-Profit Consulting"
+      ]
+    }
+  ],
+  "contact": {
+    "openHeading": "Open to Opportunities",
+    "openText": "I'm always interested in discussing new opportunities, collaborating on interesting projects, or just having a conversation about technology and education. Don't hesitate to reach out!"
+  },
+  "footer": "© 2024 Portfolio"
+}

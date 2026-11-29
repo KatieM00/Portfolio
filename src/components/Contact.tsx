@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import { Send, Github, Linkedin, ExternalLink, FileText } from 'lucide-react';
 import devpostIcon from '../../Devpost.png'; 
-import CV_icon from '../../CV_icon.png';
-import cv from '../Katie_Roberts.pdf';
+import { useContent } from '../content/ContentContext';
+import { Text } from '../edit/Editable';
 
 const Contact: React.FC = () => {
+  const { content, resolve } = useContent();
+  const links = content.profile.links;
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -92,7 +94,7 @@ const Contact: React.FC = () => {
   return (
     <section id="contact" className="py-12 px-6 lg:px-12 bg-gray-50">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-4xl font-bold text-gray-900 mb-12">Get In Touch</h2>
+        <Text path={['headings', 'contact']} as="h2" className="text-4xl font-bold text-gray-900 mb-12 block" />
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Contact Form */}
@@ -189,28 +191,28 @@ const Contact: React.FC = () => {
               
               <div className="flex flex-wrap gap-4">
                 <a
-                  href="https://www.linkedin.com/in/katieroberts00/"
+                  href={links.linkedin}
                   className="flex items-center justify-center w-12 h-12 bg-blue-600/10 text-blue-600 rounded-full font-medium hover:bg-blue-600 hover:text-white transition-colors duration-200"
                   title="LinkedIn"
                 >
                   <Linkedin className="w-6 h-6" />
                 </a>
                 <a
-                  href="https://github.com/KatieM00"
+                  href={links.github}
                   className="flex items-center justify-center w-12 h-12 bg-gray-800/10 text-gray-800 rounded-full font-medium hover:bg-gray-800 hover:text-white transition-colors duration-200"
                   title="GitHub"
                 >
                   <Github className="w-6 h-6" />
                 </a>
                 <a
-                  href="https://devpost.com/katiemroberts00?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav&_gl=1*1sm5mr3*_ga*OTg0NTIwMzg4LjE3NTI1MDMxMjQ."
+                  href={links.devpost}
                   className="flex items-center justify-center w-12 h-12 bg-orange-600/10 text-orange-600 rounded-full font-medium hover:bg-orange-600 hover:text-white transition-colors duration-200 group"
                   title="DevPost"
                 >
                   <img src={devpostIcon} alt="DevPost" className="w-10 h-10 group-hover:brightness-0 group-hover:invert transition-all duration-200" />
                 </a>
                 <a
-                  href={cv}
+                  href={resolve(content.profile.cv)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center w-12 h-12 bg-yellow-600/10 text-yellow-600 rounded-full font-medium hover:bg-gray-600 hover:text-white transition-colors duration-200 group"
@@ -222,11 +224,8 @@ const Contact: React.FC = () => {
             </div>
             
             <div className="bg-blue-50 rounded-xl p-8 border border-blue-200">
-              <h3 className="text-xl font-semibold text-blue-800 mb-4">Open to Opportunities</h3>
-              <p className="text-blue-700 leading-relaxed">
-                I'm always interested in discussing new opportunities, collaborating on interesting projects, 
-                or just having a conversation about technology and education. Don't hesitate to reach out!
-              </p>
+              <Text path={['contact', 'openHeading']} as="h3" className="text-xl font-semibold text-blue-800 mb-4 block" />
+              <Text path={['contact', 'openText']} as="p" multiline className="text-blue-700 leading-relaxed" />
             </div>
           </div>
         </div>
