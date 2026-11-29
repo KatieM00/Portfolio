@@ -123,6 +123,7 @@ const Projects: React.FC = () => {
       tools: 'React, TypeScript, Supabase, Google Maps API, Google Gemini AI, OpenWeather API, Google Places API, Netlify, PostgreSQL, Edge Functions, Row-Level Security, IONOS Domain, Bolt.new',
       learned: 'Multi-API orchestration and server-side security implementation, AI prompt engineering for location-based recommendations, real-time data fusion combining weather and places APIs, progressive web app development with mobile-first responsive design, user experience design for reducing decision fatigue, secure authentication systems, and hackathon development under tight deadlines',
       github: 'https://github.com/KatieM00/DayWeave',
+      devpost: 'https://devpost.com/katiemroberts00',
       demo: 'https://dayweave.com/'
     },
     {
@@ -154,7 +155,19 @@ const Projects: React.FC = () => {
       tools: 'Python, Google ADK, MongoDB Atlas, Gemini Flash, Knowledge Graphs, Vector Embeddings, HTML/CSS/JavaScript, YouTube API, GraphRAG, LLM Integration',
       learned: 'Knowledge graph architecture design from messy real-world transcripts, hybrid search systems combining graph and vector databases, LLM prompt engineering for civic data processing, real-time AI chat interface development, transcript cleaning and entity extraction, collaborative remote development across time zones, and building production-grade AI tools grounded in structured data',
       github: 'https://github.com/KatieM00/YuhHearDem',
+      devpost: 'https://devpost.com/katiemroberts00',
       demo: 'https://yuhheardem.com/'
+    },
+    {
+      id: 10,
+      title: 'HyperPixation - Pixelated image guessing game',
+      media: placeholderMedia('HyperPixation'),
+      overview: 'A silly but surprisingly addictive browser game built for the Code with Kiro hackathon. The idea is a mix of hyperfixation and pixels. Players get 10 levels, each with a heavily pixelated image that becomes clearer with every wrong guess (50px, 35px, 20px, 10px, then 1px). Scoring starts at 5 points and drops by one for each failed attempt, with a 30-second timer on the final guess. Images are everyday objects and views, such as animals, food, nature and landmarks, so anyone can play without needing niche knowledge.',
+      tools: 'React, TypeScript, Vite, Tailwind CSS, HTML5 Canvas for the pixelation, Vitest and Testing Library, Netlify, and Kiro as an AI development partner, turning written specs for the game flow, levels and scoring into working React components.',
+      learned: 'Applying pixelation effects to web images with Canvas and scaling, designing scoring and timing mechanics that balance fairness with challenge, using spec-driven AI-assisted development to prototype quickly while staying creative, keeping the interface simple for a casual game, and finding a reliable source of free, correctly labelled images.',
+      github: 'https://github.com/KatieM00/HyperPixation',
+      demo: 'https://hyperpixation.netlify.app/',
+      devpost: 'https://devpost.com/software/cat-chronicals'
     },
     {
       id: 3,
@@ -476,8 +489,9 @@ const Projects: React.FC = () => {
                         </a>
                         )}
 
+                        {project.devpost && (
                         <a
-                          href="https://devpost.com/katiemroberts00"
+                          href={project.devpost}
                           className="flex items-center justify-center w-12 h-12 bg-orange-600 bg-opacity-10 text-orange-600 rounded-full font-medium hover:bg-orange-600 hover:text-white transition-colors duration-200 group"
                           title="DevPost"
                          >
@@ -488,6 +502,7 @@ const Projects: React.FC = () => {
                             className="w-6 h-6 group-hover:brightness-0 group-hover:invert transition-all duration-200"
                           />
                        </a>
+                        )}
                      </div>
                     )}
                   </div>
