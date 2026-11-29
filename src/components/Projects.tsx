@@ -17,6 +17,7 @@ import shaDom2 from '../Media/sd2.png';
 import shaDom from '../Media/shaDom.pdf';
 
 import placeholder from '../Media/placeholder.svg';
+import dayweaveAd from '../Media/DayWeave_ad.mp4';
 import ps1 from '../Media/ps1.png';
 import ps2 from '../Media/ps2.png';
 import gp1 from '../Media/gp1.png';
@@ -92,6 +93,11 @@ const Projects: React.FC = () => {
           type: 'video' as const,
           src: 'https://vimeo.com/1094460411', 
           alt: 'Day Weave demo video'
+        },
+        {
+          type: 'video' as const,
+          src: dayweaveAd,
+          alt: 'Day Weave promo video'
         },
         {
           type: 'image' as const,
