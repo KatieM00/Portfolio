@@ -15,8 +15,8 @@ const Overview: React.FC = () => {
           <div className="prose prose-lg max-w-none">
             <p className="text-neutral-700 leading-relaxed mb-6">
               I’m a versatile and people-focused professional with over six years experience across customer support, internal documentation, and team leadership.
-              Currently working at 1Password as a CX Technical Representative, I provide empathetic technical support, resolve complex multi-platform issues,
-              and contribute to knowledge-sharing through internal documentation and training materials.
+              Currently working at The Adaptavist Group as a Technical Customer Success Manager for ScriptRunner, I act as a trusted technical advisor to key customers,
+              guiding product adoption, complex scripting needs and cloud migrations, and I create training and documentation that helps teams and customers get more from their tools.
             </p>
             
             <p className="text-neutral-700 leading-relaxed mb-6">

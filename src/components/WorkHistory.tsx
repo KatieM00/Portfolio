@@ -4,9 +4,25 @@ import { Calendar, MapPin, Building2 } from 'lucide-react';
 const WorkHistory: React.FC = () => {
   const workExperience = [
     {
+      company: 'The Adaptavist Group',
+      position: 'Technical Customer Success Manager, ScriptRunner',
+      duration: 'Sep 2026 - Present',
+      location: 'Remote',
+      description: "I'm a trusted technical advisor to a portfolio of key customers worth around $4m, guiding product adoption and complex scripting needs as well as Data Center to Cloud migrations. I run customer discovery sessions and demos as well as migration workshops, including 20+ independent sessions in my first month of leading customer engagements. In one quarter I closed 235 tickets and held 35 customer meetings, while monitoring account health to reduce churn and spot growth opportunities.\n\nDocumentation is a big part of the role. I've written over 160 pages of technical documentation and restructured the team's knowledge base into a single source of truth. I use AI to keep that content current, with weekly automations that publish product changelogs and newsletters, answer repeated product questions and flag out-of-date documentation. For the company hackathon I created TAG Engine, an AI assistant that matches a plain-English workflow problem to the right product.\n\nI co-lead the company's AI Office Hours, which has evolved from a monthly session into a broader AI enablement programme. Attendance was concentrated among colleagues who were already confident with AI, so we ran an anonymous survey, with over 100 responses, to identify the barriers for everyone else. Working with colleagues who contribute their time, I guide the direction of the programme and bring the right people together, which has produced an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. The sessions are also a platform for colleagues to showcase their own AI projects to the wider company, encouraging others to get involved. The aim is a safe environment where colleagues across every role can experiment with AI and build new skills, shaped by colleague feedback and the needs of the company.",
+      skills: ['Customer Success', 'Technical Documentation', 'AI Enablement', 'Jira', 'Confluence', 'Data Center to Cloud Migration']
+    },
+    {
+      company: 'The Adaptavist Group',
+      position: 'Technical Customer Success Associate, ScriptRunner',
+      duration: 'Dec 2025 - Sep 2026',
+      location: 'EMEA',
+      description: "I supported small to medium and large customer accounts through onboarding and adoption, building long-term relationships and helping customers see real return from ScriptRunner. I advised customers on best practices and compliance queries, and spotted opportunities for them to expand their use of the product. I also gave demos and training, and worked through scripts and code with customers so they could get the most out of ScriptRunner.\n\nI built technical product training and onboarding documentation for my team, including hands-on ScriptRunner courses for Jira and Confluence and a Jira fundamentals course. I also created a 90-day onboarding programme for new starters and built and led a Psychological Safety at work workshop. Beyond my own accounts I moderated discussions in the ScriptRunner Loop community and connected users with experts, and I fed customer insights back to the product teams to help shape future improvements.",
+      skills: ['Customer Success', 'Customer Onboarding', 'Training', 'Community Management', 'Documentation']
+    },
+    {
       company: '1Password',
       position: 'CX Technical Representative',
-      duration: 'Sep 2023 - Present',
+      duration: 'Sep 2023 - Nov 2025',
       location: 'Remote',
       description: 'Provided Level 2 technical support across multiple platforms (browsers, Windows, macOS, Linux) while maintaining exceptional SLA performance and high daily ticket resolution rates. Collaborated with cross-functional teams to bridge communication between customers and developers, identifying feature requests and bugs through Productboard and GitLab. Created comprehensive internal documentation to address knowledge gaps and mentored team members. Built strong B2B and B2C customer relationships through empathetic, solution-focused support, translating complex technical concepts into accessible guidance. Demonstrated proactive learning and exceptional time management while contributing to broader company KPIs.',
       skills: ['Technical Troubleshooting', 'Customer Support', 'GitLab', 'Productboard', 'Documentation', 'HTML', 'CSS', 'JavaScript']
@@ -75,7 +91,7 @@ const WorkHistory: React.FC = () => {
                     {job.location}
                   </div>
                   
-                  <p className="text-neutral-700 mb-6 leading-relaxed">{job.description}</p>
+                  <p className="text-neutral-700 mb-6 leading-relaxed whitespace-pre-line">{job.description}</p>
                   
                   <div className="flex flex-wrap gap-2">
                     {job.skills.map((skill, skillIndex) => (

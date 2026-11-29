@@ -33,6 +33,16 @@ const Projects: React.FC = () => {
 
   const projects = [
     {
+      id: 4,
+      title: 'CoinCubs - Financial Literacy & School Administration Ecosystem',
+      media: [] as MediaItem[],
+      overview: 'A full financial-literacy and classroom-management platform designed for UK primary schools. It tackles teacher administrative overload and the lack of practical financial education for pupils aged 7 to 12 together, replacing fragmented school systems with a single workflow-friendly tool that combines daily registers, behaviour management, payments and communication with a zero-prep financial education framework. Teachers run daily class operations through a streamlined interface, pupils learn budgeting, saving, community contribution and collective decision-making through a collaborative "70/30 economy", and parents use a secure portal for payments, digital form signing and school communication. Real-time updates keep teacher devices, class displays and parent accounts in sync, and individual balances stay confidential while encouraging shared responsibility.',
+      tools: 'TypeScript, React, Vite, Supabase (PostgreSQL), Row-Level Security (RLS), Google OAuth, TanStack Query, Tailwind CSS, Netlify with CI/CD',
+      learned: 'Designing an end-to-end school ecosystem with separate Teacher, Parent and Class Display interfaces, implementing GDPR-aware row-level security to protect pupil data at database level, designing a sub-5-second mobile workflow for teachers in live classroom environments, building a collaborative financial model that teaches real decision-making rather than token competition, and delivering real-time synchronisation across devices so the class runs smoothly.',
+      github: 'https://github.com/KatieM00/CoinCubsWeb',
+      demo: 'https://coincubs.netlify.app/'
+    },
+    {
       id: 1,
       title: 'Day Weave - AI planning tool',
       media: [
@@ -267,6 +277,7 @@ const Projects: React.FC = () => {
               <div key={project.id} className="bg-white rounded-xl shadow-lg overflow-hidden">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 p-8">
                   {/* Media Carousel */}
+                  {project.media.length > 0 && (
                   <div className="relative">
                     <div className="aspect-video bg-gray-100 rounded-lg overflow-hidden border border-gray-200">
                       {renderMediaItem(project.media[currentImageIndex], project.title, currentImageIndex)}
@@ -300,9 +311,10 @@ const Projects: React.FC = () => {
                       ))}
                     </div>
                   </div>
-                  
+                  )}
+
                   {/* Project Details */}
-                  <div className="space-y-4">
+                  <div className={`space-y-4 ${project.media.length === 0 ? 'lg:col-span-2' : ''}`}>
                     <h3 className="text-2xl font-bold text-gray-900 mb-6">{project.title}</h3>
                     
                     {/* Overview Section */}
