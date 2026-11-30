@@ -718,20 +718,12 @@
       "learned": "Through this process, I developed a stronger ability to structure and communicate technical information in a visually accessible way. It reinforced my understanding of new concepts, improved my documentation skills, and demonstrated how self-directed learning can feed into broader team knowledge and internal resources.",
       "documents": [
         {
-          "label": "How Group Policies and 1Password",
-          "link": "/media/gp1.png"
+          "label": "Understanding Group Policies for Native Messaging (PDF)",
+          "link": "/media/Understanding Group Policies for Native Messaging.pdf"
         },
         {
-          "label": "Understanding page structure for troubleshooting",
-          "link": "/media/ps1.png"
-        },
-        {
-          "label": "Understanding Group Policies for Native Messaging (full text)",
-          "link": "/media/groupPolicies.md"
-        },
-        {
-          "label": "Interpreting a Page Structure for Troubleshooting (full text)",
-          "link": "/media/pageStructure.md"
+          "label": "Interpreting a Page Structure for Troubleshooting (PDF)",
+          "link": "/media/Interpreting a Page Structure for Troubleshooting.pdf"
         }
       ]
     }
