@@ -2,6 +2,7 @@ import React from 'react';
 import { GraduationCap, Award, Calendar, MapPin } from 'lucide-react';
 import { useContent } from '../content/ContentContext';
 import { Text, Tags, ItemControls, AddButton } from '../edit/Editable';
+import Documents from '../edit/Documents';
 
 const NEW_EDU = { institution: 'Institution', degree: 'Qualification', duration: 'Start - End', location: 'Location', description: 'What you studied and achieved.', coursework: [], skills: [], type: 'degree' };
 
@@ -57,6 +58,7 @@ const Education: React.FC = () => {
                       <Tags path={['education', index, 'skills']} tagClassName="px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-sm font-medium border border-blue-200" />
                     </div>
                   )}
+                  <Documents path={['education', index, 'documents']} />
                 </div>
               </div>
             </div>

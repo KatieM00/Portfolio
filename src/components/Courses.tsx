@@ -2,6 +2,7 @@ import React from 'react';
 import { BookOpen, Calendar, MapPin } from 'lucide-react';
 import { useContent } from '../content/ContentContext';
 import { Text, Tags, ItemControls, AddButton } from '../edit/Editable';
+import Documents from '../edit/Documents';
 
 const NEW_COURSE = { title: 'Course title', institution: 'Provider', duration: 'Year', location: 'Online', description: 'What the course covered.', skills: [] };
 
@@ -44,6 +45,7 @@ const Courses: React.FC = () => {
                   </div>
 
                   <Tags path={['courses', index, 'skills']} tagClassName="px-2 py-1 bg-blue-50 text-blue-700 rounded text-xs font-medium border border-blue-200" />
+                  <Documents path={['courses', index, 'documents']} />
                 </div>
               </div>
             </div>

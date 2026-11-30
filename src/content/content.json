@@ -352,7 +352,13 @@
         "Data visualisation",
         "Educational research"
       ],
-      "type": "degree"
+      "type": "degree",
+      "documents": [
+        {
+          "label": "MSc dissertation (PDF)",
+          "link": "/media/Dissertation - Financial Literacy.pdf"
+        }
+      ]
     },
     {
       "institution": "The University of the West of England - (UWE)",
@@ -374,7 +380,13 @@
         "Classroom Management",
         "Digital Learning"
       ],
-      "type": "degree"
+      "type": "degree",
+      "documents": [
+        {
+          "label": "BA dissertation (PDF)",
+          "link": "/media/Dissertation 17013128.pdf"
+        }
+      ]
     },
     {
       "institution": "South Devon College ",
@@ -394,7 +406,8 @@
         "Interpersonal Skills",
         "Student Representation"
       ],
-      "type": "College degree"
+      "type": "College degree",
+      "documents": []
     }
   ],
   "projects": [
@@ -711,6 +724,14 @@
         {
           "label": "Understanding page structure for troubleshooting",
           "link": "/media/ps1.png"
+        },
+        {
+          "label": "Understanding Group Policies for Native Messaging (full text)",
+          "link": "/media/groupPolicies.md"
+        },
+        {
+          "label": "Interpreting a Page Structure for Troubleshooting (full text)",
+          "link": "/media/pageStructure.md"
         }
       ]
     }
@@ -728,7 +749,8 @@
         "Learning Objectives",
         "Content Storyboarding",
         "Training Evaluation"
-      ]
+      ],
+      "documents": []
     },
     {
       "title": "Junior Data Science Degree",
@@ -744,6 +766,12 @@
         "Machine Learning",
         "Data Visualisation",
         "Project Management"
+      ],
+      "documents": [
+        {
+          "label": "Group project documentation: Women in the Film Industry (PDF)",
+          "link": "/media/Project Documentation.pdf"
+        }
       ]
     },
     {
@@ -759,7 +787,8 @@
         "Training Strategy",
         "Measuring Learning ROI",
         "L&D Competencies"
-      ]
+      ],
+      "documents": []
     },
     {
       "title": "Project Management Fundamentals",
@@ -774,7 +803,8 @@
         "RACI Matrix",
         "Educational Design",
         "Resource Delivery"
-      ]
+      ],
+      "documents": []
     },
     {
       "title": "HTML, CSS, and JavaScript Fundamentals",
@@ -789,7 +819,8 @@
         "UI/UX Design",
         "Web Development",
         "Course Design"
-      ]
+      ],
+      "documents": []
     }
   ],
   "volunteering": [
