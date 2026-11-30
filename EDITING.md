@@ -41,3 +41,15 @@ Upload limits: images 5 MB, PDFs 15 MB, videos 25 MB. For longer videos, upload 
 - Everything in the repository is public, including uploaded files. Removing a file from the page does not delete
   it from `public/uploads/` or from the git history.
 - Settings (repo, branch, file paths, upload limits) are in `src/content/config.ts`.
+
+## Reordering carousel slides
+
+In edit mode, each project shows a numbered list of its slides under the carousel. Slide 1 is what visitors see first.
+Drag a slide to a new position, or use the buttons on it: Make first, Move earlier, Move later, Remove.
+Click a slide to show it in the carousel and edit its description.
+
+## Knowing when a save is live
+
+After Save, a message in the bottom-left corner says the save reached GitHub and is publishing.
+It changes to "Live on the site" once Netlify has published that exact save (usually 1 to 2 minutes).
+If a save fails, a red message stays on screen until you close it.

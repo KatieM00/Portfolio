@@ -1,19 +1,23 @@
 import React, { useEffect, useState } from 'react';
-import { Pencil, LogOut, Save, Download, X } from 'lucide-react';
+import { Pencil, LogOut, Save, Download, X, Loader2, CheckCircle2, AlertTriangle } from 'lucide-react';
 import { useContent } from '../content/ContentContext';
 
 /** Pencil button, sign-in dialog, edit bar and notices. Visitors only ever see the small pencil. */
+const fmt = (d: Date) => d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+
 const EditorChrome: React.FC = () => {
-  const { editing, signedIn, dirty, busy, notice, setNotice, signIn, startEditing, exitEditing, save, exportJson, logOut } = useContent();
+  const { publish, dismissPublish, editing, signedIn, dirty, busy, notice, setNotice, signIn, startEditing, exitEditing, save, exportJson, logOut } = useContent();
   const [showSignIn, setShowSignIn] = useState(false);
   const [token, setToken] = useState('');
   const [error, setError] = useState<string | null>(null);
 
+  // Errors stay on screen until closed; only informational notices fade.
+  const isError = !!notice && /failed|could not|changed since|did not/i.test(notice);
   useEffect(() => {
-    if (!notice) return;
+    if (!notice || isError) return;
     const t = setTimeout(() => setNotice(null), 8000);
     return () => clearTimeout(t);
-  }, [notice, setNotice]);
+  }, [notice, isError, setNotice]);
 
   useEffect(() => {
     if (!editing || !dirty) return;
@@ -97,9 +101,23 @@ const EditorChrome: React.FC = () => {
       )}
 
       {notice && (
-        <div className="fixed bottom-20 right-4 z-[60] max-w-sm bg-white border border-neutral-200 shadow-xl rounded-lg p-4 text-sm text-neutral-800 flex gap-3">
+        <div role={isError ? 'alert' : 'status'} className={`fixed bottom-20 right-4 z-[60] max-w-sm shadow-xl rounded-lg p-4 text-sm flex gap-3 border ${isError ? 'bg-red-50 border-red-300 text-red-800' : 'bg-white border-neutral-200 text-neutral-800'}`}>
+          {isError && <AlertTriangle className="w-4 h-4 flex-shrink-0 mt-0.5" />}
           <span className="flex-1">{notice}</span>
           <button type="button" onClick={() => setNotice(null)} className="text-neutral-400 hover:text-neutral-700"><X className="w-4 h-4" /></button>
+        </div>
+      )}
+      {publish && (
+        <div role="status" className={`fixed ${editing ? 'bottom-20' : 'bottom-4'} left-4 z-[60] max-w-sm shadow-xl rounded-lg p-3 text-sm flex items-start gap-2 border ${
+          publish.status === 'live' ? 'bg-emerald-50 border-emerald-300 text-emerald-900' : publish.status === 'slow' ? 'bg-amber-50 border-amber-300 text-amber-900' : 'bg-white border-neutral-200 text-neutral-800'}`}>
+          {publish.status === 'live' ? <CheckCircle2 className="w-4 h-4 mt-0.5 flex-shrink-0" /> : publish.status === 'slow' ? <AlertTriangle className="w-4 h-4 mt-0.5 flex-shrink-0" /> : <Loader2 className="w-4 h-4 mt-0.5 flex-shrink-0 animate-spin" />}
+          <span className="flex-1">
+            {publish.status === 'live' && <>Live on the site since {fmt(publish.liveAt!)}. Visitors now see this save.</>}
+            {publish.status === 'publishing' && <>Saved to GitHub at {fmt(publish.savedAt)}. Publishing to the site, usually 1 to 2 minutes...</>}
+            {publish.status === 'slow' && <>Saved to GitHub at {fmt(publish.savedAt)}, but the site has not updated after 5 minutes. The Netlify build may have failed. Still checking.</>}
+            <span className="block text-xs opacity-70 mt-0.5">Commit {publish.commit.slice(0, 7)}</span>
+          </span>
+          {publish.status === 'live' && <button type="button" onClick={dismissPublish} className="opacity-60 hover:opacity-100"><X className="w-4 h-4" /></button>}
         </div>
       )}
       {editing && <div className="h-20" />}

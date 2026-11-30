@@ -2,6 +2,7 @@
 import { EDIT_CONFIG as C } from './config';
 
 const API = 'https://api.github.com';
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function gh(token: string, path: string, init: RequestInit = {}) {
   const res = await fetch(`${API}${path}`, {
@@ -50,10 +51,16 @@ export interface PendingUpload { path: string; base64: string }
 /** Commits the content file plus any new uploads in a single commit. */
 export async function saveAll(token: string, contentJson: string, uploads: PendingUpload[], message: string, baseContentSha: string | null) {
   const repo = `/repos/${C.owner}/${C.repo}`;
-  const ref = await gh(token, `${repo}/git/ref/heads/${C.branch}`);
-  const headSha: string = ref.object.sha;
-  if (baseContentSha && (await currentContentSha(token, headSha)) !== baseContentSha) {
-    throw new Error('The saved content changed since you started editing (another tab or device). Export JSON to keep your edits, then refresh and try again.');
+  // GitHub can take a few seconds to show a commit we just made, so re-read before calling it a conflict.
+  let headSha = '';
+  for (let attempt = 0; ; attempt++) {
+    const ref = await gh(token, `${repo}/git/ref/heads/${C.branch}`);
+    headSha = ref.object.sha;
+    if (!baseContentSha || (await currentContentSha(token, headSha)) === baseContentSha) break;
+    if (attempt >= 5) {
+      throw new Error('The saved content changed since you started editing (another tab or device). Export JSON to keep your edits, then refresh and try again.');
+    }
+    await sleep(1500);
   }
   const head = await gh(token, `${repo}/git/commits/${headSha}`);
 
@@ -80,9 +87,10 @@ export async function saveAll(token: string, contentJson: string, uploads: Pendi
     method: 'POST',
     body: JSON.stringify({ message, tree: newTree.sha, parents: [headSha] }),
   });
-  await gh(token, `${repo}/git/refs/heads/${C.branch}`, {
+  const updated = await gh(token, `${repo}/git/refs/heads/${C.branch}`, {
     method: 'PATCH',
     body: JSON.stringify({ sha: commit.sha, force: false }),
   });
+  if (updated?.object?.sha !== commit.sha) throw new Error('GitHub did not move the branch to the new commit. Nothing was published.');
   return { commitSha: commit.sha as string, contentSha: contentBlob.sha as string };
 }

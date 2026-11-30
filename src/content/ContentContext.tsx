@@ -1,4 +1,4 @@
-import React, { createContext, useCallback, useContext, useMemo, useRef, useState } from 'react';
+import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import initialContent from './content.json';
 import { EDIT_CONFIG } from './config';
 // Imported statically: a lazy chunk vanishes when Netlify rebuilds, which broke Save in tabs left open.
@@ -10,7 +10,11 @@ export type Content = any;
 
 interface Upload { path: string; url: string; objectUrl: string; base64: string }
 
+export interface PublishState { commit: string; savedAt: Date; status: 'publishing' | 'live' | 'slow'; liveAt?: Date }
+
 interface ContentCtx {
+  publish: PublishState | null;
+  dismissPublish: () => void;
   content: Content;
   editing: boolean;
   signedIn: boolean;
@@ -59,6 +63,34 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const [notice, setNotice] = useState<string | null>(null);
   const uploads = useRef<Map<string, Upload>>(new Map());
   const baseSha = useRef<string | null>(null);
+  const [publish, setPublish] = useState<PublishState | null>(null);
+
+  // After a save, watch the live site's /version.json until Netlify has published that commit.
+  useEffect(() => {
+    if (!publish || publish.status === 'live') return;
+    let stopped = false;
+    const started = publish.savedAt.getTime();
+    const check = async () => {
+      try {
+        const r = await fetch(`/version.json?t=${Date.now()}`, { cache: 'no-store' });
+        const v = r.ok ? await r.json() : null;
+        if (stopped) return;
+        if (v?.commit === publish.commit) {
+          setPublish((p) => (p && p.commit === publish.commit ? { ...p, status: 'live', liveAt: new Date() } : p));
+          return;
+        }
+      } catch { /* keep trying */ }
+      if (stopped) return;
+      if (Date.now() - started > 5 * 60 * 1000 && publish.status !== 'slow') {
+        setPublish((p) => (p && p.commit === publish.commit ? { ...p, status: 'slow' } : p));
+      }
+      timer = window.setTimeout(check, 10000);
+    };
+    let timer = window.setTimeout(check, 15000);
+    return () => { stopped = true; clearTimeout(timer); };
+  }, [publish]);
+
+  const dismissPublish = useCallback(() => setPublish(null), []);
   const [, bump] = useState(0);
 
   const dirty = JSON.stringify(content) !== saved;
@@ -135,10 +167,11 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
       const used = [...uploads.current.values()].filter((u) => json.includes(u.url) && u.base64);
       const res = await gh.saveAll(token, json, used.map((u) => ({ path: u.path, base64: u.base64 })), 'Update portfolio content via site editor', baseSha.current);
       baseSha.current = res.contentSha;
+      setPublish({ commit: res.commitSha, savedAt: new Date(), status: 'publishing' });
       // Keep showing the local copy of new uploads until Netlify has published them.
       used.forEach((u) => { u.base64 = ''; });
       setSaved(JSON.stringify(content));
-      setNotice('Saved. Netlify is publishing the update, so it will be live in about 1 to 2 minutes.');
+      setNotice(null);
     } catch (e) {
       setNotice(`Save failed: ${(e as Error).message}`);
     } finally {
@@ -172,8 +205,8 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
   }, [dirty, saved]);
 
   const value = useMemo<ContentCtx>(
-    () => ({ content, editing, signedIn: !!token, dirty, busy, notice, get, set, update, resolve, addUpload, signIn, startEditing, exitEditing, save, exportJson, logOut, setNotice }),
-    [content, editing, token, dirty, busy, notice, get, set, update, resolve, addUpload, signIn, startEditing, exitEditing, save, exportJson, logOut],
+    () => ({ publish, dismissPublish, content, editing, signedIn: !!token, dirty, busy, notice, get, set, update, resolve, addUpload, signIn, startEditing, exitEditing, save, exportJson, logOut, setNotice }),
+    [publish, dismissPublish, content, editing, token, dirty, busy, notice, get, set, update, resolve, addUpload, signIn, startEditing, exitEditing, save, exportJson, logOut],
   );
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 };

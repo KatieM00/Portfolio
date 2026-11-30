@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight, ChevronDown, Github, ExternalLink, Trash2, P
 import devpostIcon from '../../Devpost.png';
 import { useContent } from '../content/ContentContext';
 import { Text, ItemControls, AddButton, UrlField, UploadButton, EditOnly } from '../edit/Editable';
+import SlideStrip from '../edit/SlideStrip';
 
 interface MediaItem {
   type: 'image' | 'video' | 'pdf';
@@ -89,6 +90,21 @@ const Projects: React.FC = () => {
     setActiveImageIndex((prev) => ({ ...prev, [projects[pi].id]: projects[pi].media.length }));
   };
 
+  // Reorder a slide and keep the carousel showing the slide that was moved.
+  const moveSlide = (pi: number, from: number, to: number) => {
+    update(['projects', pi, 'media'], (m: MediaItem[]) => {
+      const a = [...m];
+      const [item] = a.splice(from, 1);
+      a.splice(to, 0, item);
+      return a;
+    });
+    setActiveImageIndex((prev) => ({ ...prev, [projects[pi].id]: to }));
+  };
+  const removeSlide = (pi: number, i: number) => {
+    update(['projects', pi, 'media'], (m: MediaItem[]) => m.filter((_, k) => k !== i));
+    setActiveImageIndex((prev) => ({ ...prev, [projects[pi].id]: Math.max(0, Math.min(i, projects[pi].media.length - 2)) }));
+  };
+
   const accordion = (p: Project, pi: number, key: 'overview' | 'tools' | 'learned', label: string) => {
     const id = `${p.id}-${key}`;
     const open = expandedSections[id] || editing;
@@ -155,16 +171,24 @@ const Projects: React.FC = () => {
                       <EditOnly>
                         <div className="mt-4 p-3 rounded-lg border border-amber-300 bg-amber-50 space-y-3">
                           {hasMedia && (
-                            <div className="flex flex-wrap items-center gap-2 text-xs text-amber-900">
-                              <span className="font-semibold">This slide ({ci + 1} of {project.media.length})</span>
-                              <ItemControls listPath={['projects', pi, 'media']} index={ci} label="slide" horizontal />
-                              <input
-                                value={project.media[ci].alt || ''}
-                                onChange={(e) => set(['projects', pi, 'media', ci, 'alt'], e.target.value)}
-                                placeholder="Description (alt text)"
-                                className="flex-1 min-w-[10rem] px-2 py-1 border border-amber-300 rounded bg-white"
+                            <>
+                              <SlideStrip
+                                slides={project.media}
+                                current={ci}
+                                onSelect={(i) => setActiveImageIndex((prev) => ({ ...prev, [project.id]: i }))}
+                                onMove={(from, to) => moveSlide(pi, from, to)}
+                                onRemove={(i) => removeSlide(pi, i)}
                               />
-                            </div>
+                              <label className="flex flex-wrap items-center gap-2 text-xs text-amber-900">
+                                <span className="font-semibold">Slide {ci + 1} description</span>
+                                <input
+                                  value={project.media[ci].alt || ''}
+                                  onChange={(e) => set(['projects', pi, 'media', ci, 'alt'], e.target.value)}
+                                  placeholder="Description (read out by screen readers, not shown on the page)"
+                                  className="flex-1 min-w-[10rem] px-2 py-1 border border-amber-300 rounded bg-white"
+                                />
+                              </label>
+                            </>
                           )}
                           <div className="flex flex-wrap items-center gap-2">
                             <UploadButton accept="image/png,image/jpeg,image/webp,image/gif" label="Add image"
