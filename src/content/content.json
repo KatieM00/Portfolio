@@ -417,13 +417,13 @@
       "media": [
         {
           "type": "video",
-          "src": "https://vimeo.com/1094460411",
-          "alt": "Day Weave demo video"
-        },
-        {
-          "type": "video",
           "src": "/media/DayWeave_ad.mp4",
           "alt": "Day Weave promo video"
+        },
+        {
+          "type": "image",
+          "src": "/media/First_successful_plan_generation.png",
+          "alt": "First time success with plan generation"
         },
         {
           "type": "image",
@@ -431,9 +431,9 @@
           "alt": "Beta testing survey overview"
         },
         {
-          "type": "image",
-          "src": "/media/First_successful_plan_generation.png",
-          "alt": "First time success with plan generation"
+          "type": "video",
+          "src": "https://vimeo.com/1094460411",
+          "alt": "Day Weave demo video"
         },
         {
           "type": "image",
@@ -466,21 +466,6 @@
           "type": "video",
           "src": "/media/CoinCubs_promo.mp4",
           "alt": "CoinCubs promo video"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "CoinCubs placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "CoinCubs placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "CoinCubs placeholder 3"
         }
       ],
       "overview": "A full financial-literacy and classroom-management platform designed for UK primary schools. It tackles teacher administrative overload and the lack of practical financial education for pupils aged 7 to 12 together, replacing fragmented school systems with a single workflow-friendly tool that combines daily registers, behaviour management, payments and communication with a zero-prep financial education framework. Teachers run daily class operations through a streamlined interface, pupils learn budgeting, saving, community contribution and collective decision-making through a collaborative \"70/30 economy\", and parents use a secure portal for payments, digital form signing and school communication. Real-time updates keep teacher devices, class displays and parent accounts in sync, and individual balances stay confidential while encouraging shared responsibility.",
@@ -494,24 +479,9 @@
       "title": "TAG Engine - Hackathon AI assistant",
       "media": [
         {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "TAG Engine (Quick Demo)"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "TAG Engine placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "TAG Engine placeholder 3"
-        },
-        {
           "type": "video",
           "src": "/uploads/1796077482530-tag-engine-ask-ada-demo.mp4",
-          "alt": "TAG_Engine_Ask_Ada_demo.mp4"
+          "alt": "TAG_Engine_Demo"
         }
       ],
       "overview": "An AI assistant built for a company hackathon that takes a workflow problem described in plain English and matches it to the right product. It helps people who are not sure which tool solves their problem get to the right answer quickly, without needing to know the product range first.",
@@ -557,24 +527,9 @@
       "noSocial": true,
       "media": [
         {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI Office Hours"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI Office Hours placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI Office Hours placeholder 3"
-        },
-        {
           "type": "video",
           "src": "/uploads/1796077516189-ai-hub-and-office-hours-promo-tag-v3.mp4",
-          "alt": "AI_Hub_and_Office_Hours_promo_TAG.mp4"
+          "alt": "AI_Hub_and_Office_Hours_promo"
         }
       ],
       "overview": "I co-lead the company's AI Office Hours, guiding the programme's direction and bringing the right people together to build shared resources. These include an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. I ran an anonymous survey with over 100 responses to find the barriers to AI adoption, and opened the sessions as a platform for colleagues to showcase their own AI projects, building a safe environment to experiment with AI and build new skills.",
@@ -589,21 +544,6 @@
           "type": "video",
           "src": "/media/HyperPixation_promo.mp4",
           "alt": "HyperPixation promo video"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "HyperPixation placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "HyperPixation placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "HyperPixation placeholder 3"
         }
       ],
       "overview": "A silly but surprisingly addictive browser game built for the Code with Kiro hackathon. The idea is a mix of hyperfixation and pixels. Players get 10 levels, each with a heavily pixelated image that becomes clearer with every wrong guess (50px, 35px, 20px, 10px, then 1px). Scoring starts at 5 points and drops by one for each failed attempt, with a 30-second timer on the final guess. Images are everyday objects and views, such as animals, food, nature and landmarks, so anyone can play without needing niche knowledge.",
