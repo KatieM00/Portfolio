@@ -412,136 +412,6 @@
   ],
   "projects": [
     {
-      "id": "4",
-      "title": "CoinCubs - Financial Literacy & School Administration Ecosystem",
-      "media": [
-        {
-          "type": "video",
-          "src": "/media/CoinCubs_promo.mp4",
-          "alt": "CoinCubs promo video"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "CoinCubs placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "CoinCubs placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "CoinCubs placeholder 3"
-        }
-      ],
-      "overview": "A full financial-literacy and classroom-management platform designed for UK primary schools. It tackles teacher administrative overload and the lack of practical financial education for pupils aged 7 to 12 together, replacing fragmented school systems with a single workflow-friendly tool that combines daily registers, behaviour management, payments and communication with a zero-prep financial education framework. Teachers run daily class operations through a streamlined interface, pupils learn budgeting, saving, community contribution and collective decision-making through a collaborative \"70/30 economy\", and parents use a secure portal for payments, digital form signing and school communication. Real-time updates keep teacher devices, class displays and parent accounts in sync, and individual balances stay confidential while encouraging shared responsibility.",
-      "tools": "TypeScript, React, Vite, Supabase (PostgreSQL), Row-Level Security (RLS), Google OAuth, TanStack Query, Tailwind CSS, Netlify with CI/CD",
-      "learned": "Designing an end-to-end school ecosystem with separate Teacher, Parent and Class Display interfaces, implementing GDPR-aware row-level security to protect pupil data at database level, designing a sub-5-second mobile workflow for teachers in live classroom environments, building a collaborative financial model that teaches real decision-making rather than token competition, and delivering real-time synchronisation across devices so the class runs smoothly.",
-      "github": "https://github.com/KatieM00/CoinCubsWeb",
-      "demo": "https://coincubs.netlify.app/"
-    },
-    {
-      "id": "5",
-      "title": "TAG Engine - Hackathon AI assistant",
-      "media": [
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "TAG Engine placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "TAG Engine placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "TAG Engine placeholder 3"
-        }
-      ],
-      "overview": "An AI assistant built for a company hackathon that takes a workflow problem described in plain English and matches it to the right product. It helps people who are not sure which tool solves their problem get to the right answer quickly, without needing to know the product range first.",
-      "tools": "To be added.",
-      "learned": "To be added."
-    },
-    {
-      "id": "6",
-      "title": "AI Office Hours and AI Enablement Hub",
-      "noSocial": true,
-      "media": [
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI Office Hours placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI Office Hours placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI Office Hours placeholder 3"
-        }
-      ],
-      "overview": "I co-lead the company's AI Office Hours, guiding the programme's direction and bringing the right people together to build shared resources. These include an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. I ran an anonymous survey with over 100 responses to find the barriers to AI adoption, and opened the sessions as a platform for colleagues to showcase their own AI projects, building a safe environment to experiment with AI and build new skills.",
-      "tools": "To be added.",
-      "learned": "To be added."
-    },
-    {
-      "id": "7",
-      "title": "Weekly AI automations for customer success",
-      "noSocial": true,
-      "media": [
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI automations placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI automations placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "AI automations placeholder 3"
-        }
-      ],
-      "overview": "A set of weekly AI automations that publish changelogs and newsletters, answer repeated questions and flag out-of-date documentation, freeing up time for work with customers.",
-      "tools": "To be added.",
-      "learned": "To be added."
-    },
-    {
-      "id": "8",
-      "title": "Technical documentation and customer training",
-      "noSocial": true,
-      "media": [
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "Technical documentation and training placeholder 1"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "Technical documentation and training placeholder 2"
-        },
-        {
-          "type": "image",
-          "src": "/media/placeholder.svg",
-          "alt": "Technical documentation and training placeholder 3"
-        }
-      ],
-      "overview": "Over 160 pages of technical documentation, with the team knowledge base restructured into a single source of truth. I also built technical product training and onboarding documentation, including hands-on ScriptRunner courses for Jira and Confluence, a Jira fundamentals course and a 90-day onboarding programme, and built and led a Psychological Safety at work workshop.",
-      "tools": "To be added.",
-      "learned": "To be added."
-    },
-    {
       "id": "1",
       "title": "Day Weave - AI planning tool",
       "media": [
@@ -589,6 +459,67 @@
       "demo": "https://dayweave.com/"
     },
     {
+      "id": "4",
+      "title": "CoinCubs - Financial Literacy & School Administration Ecosystem",
+      "media": [
+        {
+          "type": "video",
+          "src": "/media/CoinCubs_promo.mp4",
+          "alt": "CoinCubs promo video"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "CoinCubs placeholder 1"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "CoinCubs placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "CoinCubs placeholder 3"
+        }
+      ],
+      "overview": "A full financial-literacy and classroom-management platform designed for UK primary schools. It tackles teacher administrative overload and the lack of practical financial education for pupils aged 7 to 12 together, replacing fragmented school systems with a single workflow-friendly tool that combines daily registers, behaviour management, payments and communication with a zero-prep financial education framework. Teachers run daily class operations through a streamlined interface, pupils learn budgeting, saving, community contribution and collective decision-making through a collaborative \"70/30 economy\", and parents use a secure portal for payments, digital form signing and school communication. Real-time updates keep teacher devices, class displays and parent accounts in sync, and individual balances stay confidential while encouraging shared responsibility.",
+      "tools": "TypeScript, React, Vite, Supabase (PostgreSQL), Row-Level Security (RLS), Google OAuth, TanStack Query, Tailwind CSS, Netlify with CI/CD",
+      "learned": "Designing an end-to-end school ecosystem with separate Teacher, Parent and Class Display interfaces, implementing GDPR-aware row-level security to protect pupil data at database level, designing a sub-5-second mobile workflow for teachers in live classroom environments, building a collaborative financial model that teaches real decision-making rather than token competition, and delivering real-time synchronisation across devices so the class runs smoothly.",
+      "github": "https://github.com/KatieM00/CoinCubsWeb",
+      "demo": "https://coincubs.netlify.app/"
+    },
+    {
+      "id": "5",
+      "title": "TAG Engine - Hackathon AI assistant",
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "TAG Engine (Quick Demo)"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "TAG Engine placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "TAG Engine placeholder 3"
+        },
+        {
+          "type": "video",
+          "src": "/uploads/1796077482530-tag-engine-ask-ada-demo.mp4",
+          "alt": "TAG_Engine_Ask_Ada_demo.mp4"
+        }
+      ],
+      "overview": "An AI assistant built for a company hackathon that takes a workflow problem described in plain English and matches it to the right product. It helps people who are not sure which tool solves their problem get to the right answer quickly, without needing to know the product range first.",
+      "tools": "",
+      "learned": "",
+      "noSocial": true
+    },
+    {
       "id": "2",
       "title": "Yuh Hear Dem - Parliamentary Intelligence System",
       "media": [
@@ -619,6 +550,36 @@
       "github": "https://github.com/KatieM00/YuhHearDem",
       "devpost": "https://devpost.com/katiemroberts00",
       "demo": "https://yuhheardem.com/"
+    },
+    {
+      "id": "6",
+      "title": "AI Office Hours and AI Enablement Hub",
+      "noSocial": true,
+      "media": [
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI Office Hours"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI Office Hours placeholder 2"
+        },
+        {
+          "type": "image",
+          "src": "/media/placeholder.svg",
+          "alt": "AI Office Hours placeholder 3"
+        },
+        {
+          "type": "video",
+          "src": "/uploads/1796077516189-ai-hub-and-office-hours-promo-tag-v3.mp4",
+          "alt": "AI_Hub_and_Office_Hours_promo_TAG.mp4"
+        }
+      ],
+      "overview": "I co-lead the company's AI Office Hours, guiding the programme's direction and bringing the right people together to build shared resources. These include an AI Hub, an AI FAQ, a prompting guide and Prompt Spark, a tool for practising and improving prompts. I ran an anonymous survey with over 100 responses to find the barriers to AI adoption, and opened the sessions as a platform for colleagues to showcase their own AI projects, building a safe environment to experiment with AI and build new skills.",
+      "tools": "",
+      "learned": ""
     },
     {
       "id": "10",
