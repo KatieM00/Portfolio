@@ -1,6 +1,8 @@
 import React, { createContext, useCallback, useContext, useMemo, useRef, useState } from 'react';
 import initialContent from './content.json';
 import { EDIT_CONFIG } from './config';
+// Imported statically: a lazy chunk vanishes when Netlify rebuilds, which broke Save in tabs left open.
+import * as gh from './github';
 
 export type Path = (string | number)[];
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -21,7 +23,7 @@ interface ContentCtx {
   resolve: (src: string) => string;
   addUpload: (file: File) => Promise<string>;
   signIn: (token: string) => Promise<void>;
-  startEditing: () => void;
+  startEditing: () => Promise<void>;
   exitEditing: () => void;
   save: () => Promise<void>;
   exportJson: () => void;
@@ -56,6 +58,7 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const [busy, setBusy] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
   const uploads = useRef<Map<string, Upload>>(new Map());
+  const baseSha = useRef<string | null>(null);
   const [, bump] = useState(0);
 
   const dirty = JSON.stringify(content) !== saved;
@@ -93,30 +96,47 @@ export const ContentProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const signIn = useCallback(async (t: string) => {
     setBusy('Checking token...');
     try {
-      const gh = await import('./github');
       await gh.verifyToken(t);
       const latest = await gh.loadLatestContent(t);
       try { sessionStorage.setItem(TOKEN_KEY, t); } catch { /* ignore */ }
       setToken(t);
-      setContent(latest);
-      setSaved(JSON.stringify(latest));
+      baseSha.current = latest.sha;
+      setContent(latest.content);
+      setSaved(JSON.stringify(latest.content));
       setEditing(true);
     } finally {
       setBusy(null);
     }
   }, []);
 
-  const startEditing = useCallback(() => setEditing(true), []);
+  // Always start from what is saved on GitHub, not what this page was built with,
+  // so edits saved earlier (and not yet published by Netlify) are never lost or overwritten.
+  const startEditing = useCallback(async () => {
+    if (!token) return;
+    setBusy('Loading latest content...');
+    try {
+      const latest = await gh.loadLatestContent(token);
+      baseSha.current = latest.sha;
+      setContent(latest.content);
+      setSaved(JSON.stringify(latest.content));
+      setEditing(true);
+    } catch (e) {
+      setNotice(`Could not load the latest content: ${(e as Error).message}`);
+    } finally {
+      setBusy(null);
+    }
+  }, [token]);
 
   const save = useCallback(async () => {
     if (!token) return;
     setBusy('Saving...');
     try {
-      const gh = await import('./github');
       const json = JSON.stringify(content, null, 2) + '\n';
-      const used = [...uploads.current.values()].filter((u) => json.includes(u.url));
-      await gh.saveAll(token, json, used.map((u) => ({ path: u.path, base64: u.base64 })), 'Update portfolio content via site editor');
-      used.forEach((u) => uploads.current.delete(u.url));
+      const used = [...uploads.current.values()].filter((u) => json.includes(u.url) && u.base64);
+      const res = await gh.saveAll(token, json, used.map((u) => ({ path: u.path, base64: u.base64 })), 'Update portfolio content via site editor', baseSha.current);
+      baseSha.current = res.contentSha;
+      // Keep showing the local copy of new uploads until Netlify has published them.
+      used.forEach((u) => { u.base64 = ''; });
       setSaved(JSON.stringify(content));
       setNotice('Saved. Netlify is publishing the update, so it will be live in about 1 to 2 minutes.');
     } catch (e) {

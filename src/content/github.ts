@@ -5,6 +5,7 @@ const API = 'https://api.github.com';
 
 async function gh(token: string, path: string, init: RequestInit = {}) {
   const res = await fetch(`${API}${path}`, {
+    cache: 'no-store',
     ...init,
     headers: {
       Accept: 'application/vnd.github+json',
@@ -29,21 +30,31 @@ export async function verifyToken(token: string): Promise<void> {
   }
 }
 
-/** Loads the latest content straight from the branch (the live site can lag a build behind). */
-export async function loadLatestContent(token: string): Promise<unknown> {
-  const file = await gh(token, `/repos/${C.owner}/${C.repo}/contents/${C.contentPath}?ref=${C.branch}`);
+/** Loads the latest content straight from the branch (the live site can lag a build behind).
+ *  Returns the file's blob sha too, so a later save can tell if someone else changed it meanwhile. */
+export async function loadLatestContent(token: string): Promise<{ content: unknown; sha: string }> {
+  const ref = await gh(token, `/repos/${C.owner}/${C.repo}/git/ref/heads/${C.branch}`);
+  const file = await gh(token, `/repos/${C.owner}/${C.repo}/contents/${C.contentPath}?ref=${ref.object.sha}`);
   const bin = atob(String(file.content).replace(/\n/g, ''));
   const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
-  return JSON.parse(new TextDecoder().decode(bytes));
+  return { content: JSON.parse(new TextDecoder().decode(bytes)), sha: file.sha as string };
+}
+
+async function currentContentSha(token: string, commitSha: string): Promise<string | undefined> {
+  const file = await gh(token, `/repos/${C.owner}/${C.repo}/contents/${C.contentPath}?ref=${commitSha}`);
+  return file?.sha;
 }
 
 export interface PendingUpload { path: string; base64: string }
 
 /** Commits the content file plus any new uploads in a single commit. */
-export async function saveAll(token: string, contentJson: string, uploads: PendingUpload[], message: string) {
+export async function saveAll(token: string, contentJson: string, uploads: PendingUpload[], message: string, baseContentSha: string | null) {
   const repo = `/repos/${C.owner}/${C.repo}`;
   const ref = await gh(token, `${repo}/git/ref/heads/${C.branch}`);
   const headSha: string = ref.object.sha;
+  if (baseContentSha && (await currentContentSha(token, headSha)) !== baseContentSha) {
+    throw new Error('The saved content changed since you started editing (another tab or device). Export JSON to keep your edits, then refresh and try again.');
+  }
   const head = await gh(token, `${repo}/git/commits/${headSha}`);
 
   const tree: { path: string; mode: string; type: string; sha: string }[] = [];
@@ -73,5 +84,5 @@ export async function saveAll(token: string, contentJson: string, uploads: Pendi
     method: 'PATCH',
     body: JSON.stringify({ sha: commit.sha, force: false }),
   });
-  return commit.sha as string;
+  return { commitSha: commit.sha as string, contentSha: contentBlob.sha as string };
 }
